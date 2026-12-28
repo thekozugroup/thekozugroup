@@ -19,23 +19,25 @@
 <details>
 <summary>Plain-text stats</summary>
 
-<p align="center"><!-- github_stats starts -->2 followers · 23 stars · 7 forks · 33 repos<!-- github_stats ends --></p>
+<p align="center"><!-- github_stats starts -->2 followers · 29 stars · 7 forks · 50 repos<!-- github_stats ends --></p>
 
 **Languages**
 
 <!-- languages starts -->
-• **Python** — 47.0%
-• **Rust** — 29.3%
-• **TypeScript** — 13.4%
-• **Kotlin** — 7.5%
-• **Swift** — 1.3%
-• **Shell** — 0.6%
+• **Rust** — 35.3%
+• **TypeScript** — 25.6%
+• **Python** — 12.1%
+• **Kotlin** — 10.3%
+• **Swift** — 6.6%
+• **JavaScript** — 5.4%
 <!-- languages ends -->
 
 **Recent Releases**
 
 <!-- recent_releases starts -->
-• No recent releases
+• [Dorsal v0.7.9](https://github.com/thekozugroup/Dorsal/releases/tag/v0.7.9) — 2026-12-27
+• [Current v0.1.0](https://github.com/thekozugroup/Current/releases/tag/v0.1.0) — 2026-12-26
+• [Chord v0.2.0](https://github.com/thekozugroup/Chord/releases/tag/v0.2.0) — 2026-12-16
 <!-- recent_releases ends -->
 
 </details>
